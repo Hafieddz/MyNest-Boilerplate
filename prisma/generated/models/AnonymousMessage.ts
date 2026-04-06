@@ -158,7 +158,7 @@ export type AnonymousMessageGroupByOutputType = {
   _max: AnonymousMessageMaxAggregateOutputType | null
 }
 
-type GetAnonymousMessageGroupByPayload<T extends AnonymousMessageGroupByArgs> = Prisma.PrismaPromise<
+export type GetAnonymousMessageGroupByPayload<T extends AnonymousMessageGroupByArgs> = Prisma.PrismaPromise<
   Array<
     Prisma.PickEnumerable<AnonymousMessageGroupByOutputType, T['by']> &
       {
@@ -954,6 +954,11 @@ export type AnonymousMessageFindManyArgs<ExtArgs extends runtime.Types.Extension
    * Skip the first `n` AnonymousMessages.
    */
   skip?: number
+  /**
+   * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+   * 
+   * Filter by unique combinations of AnonymousMessages.
+   */
   distinct?: Prisma.AnonymousMessageScalarFieldEnum | Prisma.AnonymousMessageScalarFieldEnum[]
 }
 
